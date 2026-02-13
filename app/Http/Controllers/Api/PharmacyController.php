@@ -41,7 +41,6 @@ class PharmacyController extends Controller
      */
     public function searchWarehouses(Request $request)
     {
-        return response()->json($request->query('query'));
         $user = $request->user();
 
         $request->validate([
